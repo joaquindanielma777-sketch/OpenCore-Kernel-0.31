@@ -1,5 +1,3 @@
-# OpenCore-Kernel-0.31
-
 # OpenCore-Kernel (OCK)
 
 **OpenCore-Kernel** is a lightweight, modular, and open-source kernel written from scratch in C and Assembly. It is designed for educational purposes, system experimentation, and as a foundation for building custom operating systems.
